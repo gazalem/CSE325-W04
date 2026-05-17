@@ -4,6 +4,24 @@ bin/
 obj/
 *.lscache
 
+### SQLite3 ###
+# Ignore the specific database file
+*.sqlite3
+*.sqlite
+*.db
+
+# Ignore temporary and journal files created by SQLite
+*.db-shm
+*.db-wal
+*.db
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+### Secrets ###
+.env
+
+
 # Common node modules locations
 /node_modules
 /wwwroot/node_modules
