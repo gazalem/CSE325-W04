@@ -1,0 +1,21 @@
+### LOCAL VARIABLES
+@baseUrl = http://localhost:5077
+@catsFacts = https://cat-fact.herokuapp.com
+
+### Query new HelloWorldController
+GET {{baseUrl}}/HelloWorld
+
+### Query new HelloWorldController Welcome
+GET {{baseUrl}}/HelloWorld/Welcome
+
+### Query new HelloWorldController Welcome with name
+GET {{baseUrl}}/HelloWorld/Welcome?name=John
+
+### Query new HelloWorldController Welcome with name and numTimes
+GET {{baseUrl}}/HelloWorld/Welcome?name=John&numTimes=3
+
+### Query new HelloWorldController Welcome not matching pattern
+GET {{baseUrl}}/HelloWorld/Welcome/3?name=John
+
+### TEST
+GET {{catsFacts}}/facts
